@@ -1,2 +1,2 @@
-# Sales_Dashboard
-Interactive Sales Dashboard built using SQL and Power BI to analyze revenue trends, product performance, and regional sales insights
+This project presents an interactive Sales Dashboard developed using SQL for data extraction and Power BI for data visualization. The dashboard analyzes sales performance across different regions, products, and time periods to support data-driven decision-making.
+SQL was used to clean, filter, and aggregate raw sales data, while Power BI was used to create dynamic visualizations, KPIs, and drill-down reports for enhanced business insights.
